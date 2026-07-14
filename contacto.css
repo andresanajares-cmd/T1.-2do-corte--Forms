@@ -1,0 +1,56 @@
+
+
+form{
+    border : 1px solid #ccc;
+    width: 35%;
+    border-radius: 10px;
+    margin: 0 auto;
+    margin-top: 40px;
+    padding: 25px;
+    transition: 0.3s ease-in-out;
+    background-color: #ffff;
+  
+}
+
+input[type="email"]:invalid {
+  border-color: #ff4d4f;
+  background-color: #fff2f2;
+  box-shadow: 0 0 5px #ff4d4f;
+}
+
+
+input[type="email"]:invalid::after {
+  content: "⚠️";
+  position: absolute;
+  right: 10px;
+}
+
+input[type="tel"]:invalid {
+  border-color: #ff4d4f;
+  background-color: #fff2f2;
+  box-shadow: 0 0 5px #ff4d4f;
+}
+input[type="tel"] {
+  width: 75%;
+}
+.number label {
+  width: 100%;
+}
+.number{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.pais{
+    width: 20%;
+    margin-right: auto;
+}
+
+form:hover {
+    box-shadow: 0 0 10px #ccc;
+    transform: scale(1.02);
+}
+button[type="submit"] {
+    width: 100%;
+    margin-top: 20px;
+}

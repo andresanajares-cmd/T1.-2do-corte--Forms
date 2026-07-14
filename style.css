@@ -1,0 +1,27 @@
+form{
+    border : 1px solid #ccc;
+    width: 35%;
+    border-radius: 10px;
+    margin: 0 auto;
+    margin-top: 40px;
+    padding: 20px;
+    transition: 0.3s ease-in-out;
+}
+
+input[type="email"]:invalid {
+  border-color: #ff4d4f;
+  background-color: #fff2f2;
+  box-shadow: 0 0 5px #ff4d4f;
+}
+
+
+input[type="email"]:invalid::after {
+  content: "⚠️";
+  position: absolute;
+  right: 10px;
+}
+
+form:hover {
+    box-shadow: 0 0 10px #ccc;
+    transform: scale(1.02);
+}
